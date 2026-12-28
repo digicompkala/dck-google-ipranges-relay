@@ -5,8 +5,8 @@
     "source_entries": 1113,
     "unique_cidrs": 1113
   },
-  "generated_at": "2026-12-25T22:54:58Z",
-  "payload_sha256": "a81dfcf8268b51912afaf656075c7876be78e44b8fb28e95c556eeaf3d5d31dd",
+  "generated_at": "2026-12-28T22:28:25Z",
+  "payload_sha256": "ed61ac253637da7dcd06d133159b3eba273af31c55d2c67a39d4508e15263242",
   "policy": {
     "excluded_reason": "This broader feed may include user-controlled Google Cloud/App Engine fetchers; it is intentionally not trusted as a blanket whitelist source.",
     "excluded_source": "user-triggered-fetchers.json",
@@ -4478,7 +4478,7 @@
   "schema_version": 1,
   "sources": {
     "common-crawlers": {
-      "creation_time": "2026-12-25T15:55:45.000000",
+      "creation_time": "2026-12-28T15:55:44.000000",
       "range_count": 317,
       "ranges": [
         "34.22.85.0/27",
@@ -4799,11 +4799,11 @@
         "2001:4860:4801:b5::/64",
         "2001:4860:4801:b6::/64"
       ],
-      "raw_sha256": "b211bdeda159d7f3ba32217ec3fa8825c9c49876cd379151ef9f8afc480e4f6d",
+      "raw_sha256": "cf2ae1be4de47d713c5105b0fd249752ff7cd7ee9293111fcd443f933fc1ed5e",
       "url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json"
     },
     "special-crawlers": {
-      "creation_time": "2026-12-25T15:55:45.000000",
+      "creation_time": "2026-12-28T15:55:44.000000",
       "range_count": 272,
       "ranges": [
         "66.249.87.0/27",
@@ -5079,11 +5079,11 @@
         "2001:4860:4801:20b5::/64",
         "2001:4860:4801:20b6::/64"
       ],
-      "raw_sha256": "31fe5cc5fa25338a94f184a6e707de057695924a33f641fc2b13221b48e3b864",
+      "raw_sha256": "305433130cb3b0fd418a5be323c26773db87d1bcf9b87aff927a062e02b1f2fb",
       "url": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json"
     },
     "user-triggered-agents": {
-      "creation_time": "2026-12-25T15:55:45.000000",
+      "creation_time": "2026-12-28T15:55:44.000000",
       "range_count": 20,
       "ranges": [
         "74.125.232.0/28",
@@ -5107,11 +5107,11 @@
         "2001:4860:c::60/124",
         "2001:4860:c::70/124"
       ],
-      "raw_sha256": "f53872d304b56db40183a1ae68563599561eb82a3ee60d0d7566a18169530d04",
+      "raw_sha256": "45c678d83491cd1d0231789aa8ef5f3c5e12c6704eab360b6bec85986187eb0e",
       "url": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json"
     },
     "user-triggered-fetchers-google": {
-      "creation_time": "2026-12-25T15:55:45.000000",
+      "creation_time": "2026-12-28T15:55:44.000000",
       "range_count": 504,
       "ranges": [
         "64.233.172.0/27",
@@ -5619,7 +5619,7 @@
         "2001:4860:4801:416a::/64",
         "2001:4860:4801:416b::/64"
       ],
-      "raw_sha256": "171114a35b234b458daf071059e649a89db4987d4d4ea64407f4bef65c3e645a",
+      "raw_sha256": "13b14ba773e70ec176936b87dfbddae04cdf96a16c6e2ee286cd63a0f97dabb1",
       "url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json"
     }
   }
